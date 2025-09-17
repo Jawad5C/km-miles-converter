@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KM ↔ Miles Converter</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">Distance Converter</h1>
+            <p class="subtitle">Convert between Kilometers and Miles</p>
+        </header>
+
+        <main class="converter-section">
+            <div class="converter-card">
+                <div class="input-group">
+                    <label for="km-input" class="input-label">Kilometers (km)</label>
+                    <div class="input-container">
+                        <input type="number" id="km-input" class="input-field" placeholder="Enter kilometers" step="0.01">
+                        <span class="unit">km</span>
+                    </div>
+                </div>
+
+                <div class="swap-button-container">
+                    <button id="swap-btn" class="swap-button" aria-label="Swap conversion direction">
+                        <svg class="swap-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 16V4m0 0L3 8m4-4l4 4m6 0v12m0 0l4-4m-4 4l-4-4"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="input-group">
+                    <label for="miles-input" class="input-label">Miles (mi)</label>
+                    <div class="input-container">
+                        <input type="number" id="miles-input" class="input-field" placeholder="Enter miles" step="0.01">
+                        <span class="unit">mi</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="conversion-info">
+                <div class="info-card">
+                    <h3>Conversion Formula</h3>
+                    <p><strong>Km to Miles:</strong> miles = kilometers × 0.621371</p>
+                    <p><strong>Miles to Km:</strong> kilometers = miles × 1.60934</p>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2024 Distance Converter. Built with ❤️</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
